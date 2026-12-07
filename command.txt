@@ -1,3 +1,5 @@
+Начало 
+
 cd /d/disk_h/My_doc/GitLab
 cd /d/disk_h/My_doc/GitLab/hello
 cd /d/disk_h/My_doc/GitLab/LearnGit_stepic
@@ -208,6 +210,8 @@ cd /c/temp/obuch/stepic/GitLab
 	git push -u origin <имя_локальной_ветки> - Рекомендуется при первой отправке
 		
 	git branch --set-upstream-to=origin/<имя_удалённой_ветки> <имя_локальной_ветки> - Способ 2 (указание связи)
+
+	git branch --unset-upstream <имя_локальной_ветки> - удаление связи
 
 Слияние и отправка изменений
 
